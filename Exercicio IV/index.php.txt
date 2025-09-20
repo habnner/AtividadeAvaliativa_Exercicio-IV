@@ -1,0 +1,40 @@
+<?php
+function numero($linha, $coluna){
+    echo "digite o valor para os respectivos locais[$linha][$coluna]: ";
+    return (fgets(STDIN));
+}
+
+$matriz1 =[];
+$matriz2 =[];
+$resultado =[];
+
+echo "preenchendo a primeira matriz: \n";
+for($i = 0; $i < 3; $i++){
+    for($j = 0; $j < 3; $j++){
+        $matriz1[$i][$j] = numero($i , $j );
+    }
+}
+echo "preenchendo a segunda matriz: \n";
+for($i = 0; $i < 3; $i++){
+    for($j = 0; $j < 3; $j++){
+        $matriz2[$i][$j] = numero($i , $j );
+    }
+}
+
+for($i = 0; $i < 3; $i++){
+    for($j = 0; $j < 3; $j++){
+        $resultado[$i][$j] = $matriz1[$i][$j] + $matriz2[$i][$j];
+    }
+}
+
+echo"Resultado da soma\n";
+
+for($i = 0; $i < 3; $i++){
+    for($j = 0; $j < 3; $j++){
+      echo $resultado[$i][$j] . " ";
+     
+    } 
+    echo"\n";
+}
+
+?>
